@@ -177,7 +177,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ---------- ПАРТИКЛЫ (АТМОСФЕРНЫЕ ИСКРЫ И ПЕПЕЛ) ----------
     const particleCanvas = document.getElementById('radar-particles');
-    if (particleCanvas) {
+    const reduceParticleMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (particleCanvas && !reduceParticleMotion) {
         const ctx = particleCanvas.getContext('2d');
         let dpr = window.devicePixelRatio || 1;
         let width = window.innerWidth;

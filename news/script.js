@@ -123,7 +123,7 @@ function renderList(news) {
 
         const card = document.createElement('a');
         card.className = 'news-card';
-        card.href = `article.html?slug=${encodeURIComponent(item.slug)}`;
+        card.href = `articles/${encodeURIComponent(item.slug)}/`;
         card.setAttribute('aria-label', title);
 
         const imgHtml = item.image && item.image !== '...'
@@ -282,7 +282,7 @@ function showArticleSkeleton() {
 
 function initArticlePage() {
     const params = new URLSearchParams(window.location.search);
-    const slug = params.get('slug') || '';
+    const slug = document.body.dataset.articleSlug || params.get('slug') || '';
 
     showArticleSkeleton();
 
@@ -347,7 +347,7 @@ function formatContent(text) {
     }
     return text
         .split(/\n\n+/)
-        .map(p => `<p>${p.replace(/\n/g, '<br>')}</p>`)
+        .map(p => `<p>${escHtml(p).replace(/\n/g, '<br>')}</p>`)
         .join('');
 }
 
@@ -479,7 +479,8 @@ function applyLanguage(lang) {
 ───────────────────────────────────────── */
 function initParticles() {
     const particleCanvas = document.getElementById('radar-particles');
-    if (!particleCanvas) return;
+    const reduceParticleMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!particleCanvas || reduceParticleMotion) return;
 
     const ctx = particleCanvas.getContext('2d');
     let dpr = window.devicePixelRatio || 1;

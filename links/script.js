@@ -185,7 +185,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // --- СИСТЕМА ЧАСТИЦ (АТМОСФЕРНЫЕ ИСКРЫ И ПЕПЕЛ) ---
 const canvas = document.getElementById('bg-particles');
-if (canvas) {
+const reduceParticleMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (canvas && !reduceParticleMotion) {
     const ctx = canvas.getContext('2d');
     let dpr = window.devicePixelRatio || 1;
     let width = window.innerWidth;

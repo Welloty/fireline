@@ -326,7 +326,7 @@ h1, h2, h3, h4, h5, h6,
 
 .btn-primary:hover {
     background-color: var(--accent-red-hover);
-    transform: translateY(-2px);
+    transform: translateY(-1px);
     box-shadow: 0 6px 20px rgba(204, 60, 46, 0.3);
 }
 
@@ -497,7 +497,7 @@ h1, h2, h3, h4, h5, h6,
 
 .btn-hero-android:hover {
     background: var(--accent-red-hover);
-    transform: translateY(-2px);
+    transform: translateY(-1px);
     box-shadow: 0 10px 28px rgba(204, 60, 46, 0.45);
 }
 
@@ -512,7 +512,7 @@ h1, h2, h3, h4, h5, h6,
 .btn-hero-windows:hover {
     background: rgba(26, 32, 42, 0.95);
     border-color: rgba(204, 60, 46, 0.4);
-    transform: translateY(-2px);
+    transform: translateY(-1px);
     box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
 }
 
@@ -524,7 +524,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .btn-hero-cta:hover .icon-platform {
-    transform: scale(1.1);
+    transform: scale(1.04);
 }
 
 .icon-android {
@@ -837,7 +837,7 @@ h1, h2, h3, h4, h5, h6,
 .carousel-btn:hover {
     background: var(--accent-red);
     border-color: var(--accent-red);
-    transform: translateY(-2px);
+    transform: translateY(-1px);
     box-shadow: 0 4px 15px rgba(204, 60, 46, 0.35);
 }
 
@@ -886,12 +886,12 @@ h1, h2, h3, h4, h5, h6,
 
 .slide-card:hover {
     border-color: rgba(204, 60, 46, 0.4);
-    transform: translateY(-3px);
+    transform: translateY(-2px);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
 }
 
 .slide-card:hover .slide-img {
-    transform: scale(1.05);
+    transform: scale(1.02);
 }
 
 .slide-card:hover .slide-zoom-icon {
@@ -1294,7 +1294,7 @@ h1, h2, h3, h4, h5, h6,
 
 .card:hover {
     border-color: rgba(204, 60, 46, 0.4);
-    transform: translateY(-4px);
+    transform: translateY(-2px);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
@@ -1323,11 +1323,11 @@ h1, h2, h3, h4, h5, h6,
     color: #ffffff;
     border-color: var(--accent-red);
     box-shadow: 0 0 20px rgba(204, 60, 46, 0.55);
-    transform: translateY(-2px);
+    transform: translateY(-1px);
 }
 
 .card:hover .card-icon-wrapper svg {
-    transform: scale(1.1);
+    transform: scale(1.04);
 }
 
 .card h3 {
