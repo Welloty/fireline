@@ -72,5 +72,12 @@
     "content": "Изменения:\n\nМультиплеер 2 на 2\n\nПервая ветка самолётов: Су-30СМ → Су-30СМ2\n\nВернулась надпись «Пуск!» при входящей ИК-ракете\n\nНастройка спавна в свободном полёте: минимальную дистанцию появления истребителей можно выбрать от 5 до 70 км\n\nДругие небольшие изменения",
     "content_en": "Changes:\n\n2v2 multiplayer\n\nFirst aircraft branch: Su-30SM → Su-30SM2\n\nThe \"Launch!\" warning has returned for incoming IR-guided missiles\n\nSpawn settings in free flight: the minimum spawn distance for fighters can now be set between 5 and 70 km\n\nOther minor changes",
     "content_ua": "Зміни:\n\nМультиплеєр 2 на 2\n\nПерша гілка літаків: Су-30СМ → Су-30СМ2\n\nПовернувся напис «Пуск!» при вхідній ІЧ-ракеті\n\nНалаштування спавна у вільному польоті: мінімальну дистанцію появи винищувачів можна вибрати від 5 до 70 км.\n\nІнші невеликі зміни"
+  },
+  {
+    "slug": "test",
+    "published": true,
+    "published_at": "2026-12-15",
+    "title": "test",
+    "content": "Test"
   }
 ]
